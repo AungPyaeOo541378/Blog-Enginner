@@ -1,0 +1,9 @@
+<?php
+  require_once("./header.php");
+  require_once("../../dataBaseConnect/dbConnection.php");
+  require_once("../../source/navbar.php");
+?>
+ post
+<?php
+  require_once("./footer.php");
+?>
