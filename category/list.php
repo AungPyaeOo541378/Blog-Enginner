@@ -5,10 +5,7 @@
 
   $categoryStatus=false;
 
-   $categorySql= "select * from category order by id desc";
-   $responce= $pdo->prepare($categorySql);
-   $responce->execute();
-   $Data= $responce->fetchAll(PDO::FETCH_ASSOC);
+ require_once("./helper/categoryList.php");
 
   
    
@@ -65,7 +62,7 @@
                            </div>
                            <div class='col'>
                              <a href='updatePage.php?id=$id' class='btn btn-primary'><i class='fa-solid fa-pen-to-square'></i></a>
-                             <a href='delete.php?id=$id' class='btn btn-primary'><i class='fa-solid fa-trash'></i></i></a>
+                             <a href='delete.php?id=$id' class='btn btn-danger'><i class='fa-solid fa-trash'></i></i></a>
                            </div>
                          </div>
                         ";
@@ -79,4 +76,5 @@
 
 <?php
   require_once("./layout/footer.php");
+  
 ?>
